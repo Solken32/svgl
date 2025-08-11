@@ -7,7 +7,7 @@
 
 <div align="center">
     <a href="https://svgl.app" target="_blank">
-        Explore
+        _Explore_
     </a>
     <span>&nbsp;✦&nbsp;</span>
     <a href="https://github.com/pheralb/svgl/issues/new?assignees=&labels=request&projects=&template=request-svg.yml&title=%5B%F0%9F%94%94+Request+SVG%5D%3A+">
