@@ -23,7 +23,7 @@
     </a>
     <span>&nbsp;✦&nbsp;</span>
     <a href="https://svgl.app/api">
-        API
+        _API_
     </a>
     <span>&nbsp;✦&nbsp;</span>
     <a href="#%EF%B8%8F-contributing">
